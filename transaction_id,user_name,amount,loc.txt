@@ -1,0 +1,6 @@
+transaction_id,user_name,amount,location,usual_location,transactions_in_1_hour
+101,Anjali,2000,India,India,2
+102,Rahul,75000,India,India,1
+103,Sneha,150000,USA,India,1
+104,Amit,3000,India,India,7
+105,Priya,1200,India,India,1
